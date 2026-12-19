@@ -13,6 +13,7 @@
 
 ## Télécharger
 
+<a href="https://play.google.com/store/apps/details?id=com.zellock.app"><img src="images/get-android.webp" alt="Android (Google Play)" height="68"></a>
 <a href="https://github.com/javamohammed/zellock/releases/download/v0.1.0/Zellock_0.1.0_x64-setup.exe"><img src="images/get-windows.webp" alt="Windows (.exe)" height="68"></a>
 <a href="https://github.com/javamohammed/zellock/releases/download/v0.1.0/Zellock_0.1.0_amd64.deb"><img src="images/get-deb.webp" alt="Debian / Ubuntu (.deb)" height="68"></a>
 <a href="https://github.com/javamohammed/zellock/releases/download/v0.1.0/Zellock_0.1.0_x86_64.flatpak"><img src="images/get-flatpak.webp" alt="Linux (Flatpak)" height="68"></a>
@@ -50,7 +51,7 @@ L’extension fonctionne avec l’application Zellock du même ordinateur. Elle 
 
 ## Sur votre téléphone
 
-L’application Android s’ouvre avec votre empreinte et se synchronise avec votre ordinateur. Elle est en cours d’examen sur Google Play.
+L’application Android s’ouvre avec votre empreinte et se synchronise avec votre ordinateur. Elle est disponible sur [Google Play](https://play.google.com/store/apps/details?id=com.zellock.app).
 
 <p align="center"><img src="images/phone.webp" alt="L’application Android : ouverture par empreinte, réglages, synchronisation et contrôle de sécurité." width="100%"></p>
 

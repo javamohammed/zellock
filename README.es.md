@@ -13,6 +13,7 @@
 
 ## Descargar
 
+<a href="https://play.google.com/store/apps/details?id=com.zellock.app"><img src="images/get-android.webp" alt="Android (Google Play)" height="68"></a>
 <a href="https://github.com/javamohammed/zellock/releases/download/v0.1.0/Zellock_0.1.0_x64-setup.exe"><img src="images/get-windows.webp" alt="Windows (.exe)" height="68"></a>
 <a href="https://github.com/javamohammed/zellock/releases/download/v0.1.0/Zellock_0.1.0_amd64.deb"><img src="images/get-deb.webp" alt="Debian / Ubuntu (.deb)" height="68"></a>
 <a href="https://github.com/javamohammed/zellock/releases/download/v0.1.0/Zellock_0.1.0_x86_64.flatpak"><img src="images/get-flatpak.webp" alt="Linux (Flatpak)" height="68"></a>
@@ -50,7 +51,7 @@ La extensión funciona con la aplicación Zellock del mismo ordenador. Está en 
 
 ## En tu teléfono
 
-La aplicación de Android se abre con tu huella y se sincroniza con tu ordenador. Está en revisión en Google Play.
+La aplicación de Android se abre con tu huella y se sincroniza con tu ordenador. Está disponible en [Google Play](https://play.google.com/store/apps/details?id=com.zellock.app).
 
 <p align="center"><img src="images/phone.webp" alt="La aplicación de Android: apertura con huella, ajustes, sincronización y revisión de seguridad." width="100%"></p>
 

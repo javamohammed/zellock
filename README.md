@@ -13,6 +13,7 @@
 
 ## Download
 
+<a href="https://play.google.com/store/apps/details?id=com.zellock.app"><img src="images/get-android.webp" alt="Android (Google Play)" height="68"></a>
 <a href="https://github.com/javamohammed/zellock/releases/download/v0.1.0/Zellock_0.1.0_x64-setup.exe"><img src="images/get-windows.webp" alt="Windows (.exe)" height="68"></a>
 <a href="https://github.com/javamohammed/zellock/releases/download/v0.1.0/Zellock_0.1.0_amd64.deb"><img src="images/get-deb.webp" alt="Debian / Ubuntu (.deb)" height="68"></a>
 <a href="https://github.com/javamohammed/zellock/releases/download/v0.1.0/Zellock_0.1.0_x86_64.flatpak"><img src="images/get-flatpak.webp" alt="Linux (Flatpak)" height="68"></a>
@@ -50,7 +51,7 @@ The extension works with the Zellock app on the same computer. It is in review a
 
 ## On your phone
 
-The Android app opens with your fingerprint and syncs with your computer. It is in review at Google Play.
+The Android app opens with your fingerprint and syncs with your computer. Get it on [Google Play](https://play.google.com/store/apps/details?id=com.zellock.app).
 
 <p align="center"><img src="images/phone.webp" alt="The Android app: fingerprint unlock, settings, sync and security check." width="100%"></p>
 

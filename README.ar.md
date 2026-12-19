@@ -15,6 +15,7 @@
 
 ## التحميل
 
+<a href="https://play.google.com/store/apps/details?id=com.zellock.app"><img src="images/get-android.webp" alt="Android (Google Play)" height="68"></a>
 <a href="https://github.com/javamohammed/zellock/releases/download/v0.1.0/Zellock_0.1.0_x64-setup.exe"><img src="images/get-windows.webp" alt="Windows (.exe)" height="68"></a>
 <a href="https://github.com/javamohammed/zellock/releases/download/v0.1.0/Zellock_0.1.0_amd64.deb"><img src="images/get-deb.webp" alt="Debian / Ubuntu (.deb)" height="68"></a>
 <a href="https://github.com/javamohammed/zellock/releases/download/v0.1.0/Zellock_0.1.0_x86_64.flatpak"><img src="images/get-flatpak.webp" alt="Linux (Flatpak)" height="68"></a>
@@ -52,7 +53,7 @@
 
 ## على هاتفك
 
-يفتح تطبيق Android ببصمتك ويتزامن مع حاسوبك، وهو الآن قيد المراجعة في Google Play.
+يفتح تطبيق Android ببصمتك ويتزامن مع حاسوبك، وتجده على [Google Play](https://play.google.com/store/apps/details?id=com.zellock.app).
 
 <p align="center"><img src="images/phone.webp" alt="تطبيق Android: الفتح بالبصمة والإعدادات والمزامنة وفحص الأمان." width="100%"></p>
 
