@@ -47,7 +47,7 @@
 
 ## في متصفحك
 
-تعمل الإضافة مع تطبيق Zellock على الحاسوب نفسه، وهي الآن قيد المراجعة في متاجر Chrome وEdge وFirefox.
+تعمل الإضافة مع تطبيق Zellock على الحاسوب نفسه. **[ثبّتها على Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/cnpjccpkpcifmkmbagkipijjcmmajacb)**، وهي قيد المراجعة في متجري Chrome وFirefox.
 
 <p align="center"><img src="images/browser-ar.webp" alt="إضافة المتصفح: الخزينة ورمز التحقق ومولّد كلمات المرور." width="100%"></p>
 

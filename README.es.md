@@ -45,7 +45,7 @@
 
 ## En tu navegador
 
-La extensión funciona con la aplicación Zellock del mismo ordenador. Está en revisión en las tiendas de Chrome, Edge y Firefox.
+La extensión funciona con la aplicación Zellock del mismo ordenador. **[Instálala en Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/cnpjccpkpcifmkmbagkipijjcmmajacb)**. Está en revisión en las tiendas de Chrome y Firefox.
 
 <p align="center"><img src="images/browser-es.webp" alt="La extensión: bóveda, código de dos factores y generador de contraseñas." width="100%"></p>
 

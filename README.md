@@ -45,7 +45,7 @@
 
 ## In your browser
 
-The extension works with the Zellock app on the same computer. It is in review at the Chrome, Edge and Firefox stores.
+The extension works with the Zellock app on the same computer. **[Get it for Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/cnpjccpkpcifmkmbagkipijjcmmajacb)**. It is in review at the Chrome and Firefox stores.
 
 <p align="center"><img src="images/browser-en.webp" alt="The browser extension: vault, two-factor code and password generator." width="100%"></p>
 

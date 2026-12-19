@@ -45,7 +45,7 @@
 
 ## Dans votre navigateur
 
-L’extension fonctionne avec l’application Zellock du même ordinateur. Elle est en cours d’examen sur les boutiques Chrome, Edge et Firefox.
+L’extension fonctionne avec l’application Zellock du même ordinateur. **[Installez-la sur Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/cnpjccpkpcifmkmbagkipijjcmmajacb)**. Elle est en cours d’examen sur les boutiques Chrome et Firefox.
 
 <p align="center"><img src="images/browser-fr.webp" alt="L’extension : coffre, code à deux facteurs et générateur de mots de passe." width="100%"></p>
 
