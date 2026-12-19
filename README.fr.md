@@ -136,7 +136,7 @@ Non. Ce dépôt ne contient que les téléchargements.
 
 <div align="center">
 
-[Politique de confidentialité](https://javamohammed.github.io/privacy-zellock.html) · [Soutenir Zellock sur Ko-fi](https://ko-fi.com/zellock) · Contact: [atlasia.labs@gmail.com](mailto:atlasia.labs@gmail.com)
+[Politique de confidentialité](https://javamohammed.github.io/privacy-zellock.html) · [Soutenir Zellock sur Ko-fi](https://ko-fi.com/zellock) · Contact : [atlasia.labs@gmail.com](mailto:atlasia.labs@gmail.com)
 
 © Atlasia Labs. Tous droits réservés.
 

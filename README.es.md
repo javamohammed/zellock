@@ -64,8 +64,7 @@ La aplicación de Android se abre con tu huella y se sincroniza con tu ordenador
 <tr><td><b>Apertura</b></td><td>Huella en Android, Windows Hello en Windows, y bloqueo automático</td></tr>
 </table>
 
-> [!IMPORTANT]
-> Si olvidas tu contraseña maestra, nadie puede recuperarla. Crea una clave de recuperación en los ajustes y guárdala en un lugar seguro.
+> **Importante:** Si olvidas tu contraseña maestra, nadie puede recuperarla. Crea una clave de recuperación en los ajustes y guárdala en un lugar seguro.
 
 <p align="center"><img src="images/band.webp" alt="" width="100%"></p>
 
