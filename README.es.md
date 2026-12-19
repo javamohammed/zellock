@@ -25,20 +25,20 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="images/icon-finger.webp" alt="" width="48" align="left" hspace="10"><b>Rellena por ti</b><br>Contraseñas, tarjetas y direcciones, en el navegador y en las aplicaciones de Android.</td>
-<td width="50%" valign="top"><img src="images/icon-key.webp" alt="" width="48" align="left" hspace="10"><b>Llaves de acceso</b><br>Entra sin contraseña, en el navegador y en Android 14 o posterior.</td>
+<td width="50%" valign="top"><img src="images/icon-finger.webp" alt="" width="48"><br><b>Rellena por ti</b><br>Contraseñas, tarjetas y direcciones, en el navegador y en las aplicaciones de Android.</td>
+<td width="50%" valign="top"><img src="images/icon-key.webp" alt="" width="48"><br><b>Llaves de acceso</b><br>Entra sin contraseña, en el navegador y en Android 14 o posterior.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="images/icon-clock.webp" alt="" width="48" align="left" hspace="10"><b>Códigos de dos factores</b><br>Los códigos TOTP junto a la contraseña, con lectura de códigos QR en el teléfono.</td>
-<td width="50%" valign="top"><img src="images/icon-dice.webp" alt="" width="48" align="left" hspace="10"><b>Contraseñas fuertes</b><br>Una nueva para cada sitio, con la longitud que elijas.</td>
+<td width="50%" valign="top"><img src="images/icon-clock.webp" alt="" width="48"><br><b>Códigos de dos factores</b><br>Los códigos TOTP junto a la contraseña, con lectura de códigos QR en el teléfono.</td>
+<td width="50%" valign="top"><img src="images/icon-dice.webp" alt="" width="48"><br><b>Contraseñas fuertes</b><br>Una nueva para cada sitio, con la longitud que elijas.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="images/icon-shield.webp" alt="" width="48" align="left" hspace="10"><b>Revisión de seguridad</b><br>Encuentra contraseñas débiles, repetidas, antiguas o filtradas.</td>
-<td width="50%" valign="top"><img src="images/icon-refresh.webp" alt="" width="48" align="left" hspace="10"><b>Sincronización cifrada</b><br>Con tu propia cuenta de Google Drive, Dropbox o WebDAV. Puedes conectar varias.</td>
+<td width="50%" valign="top"><img src="images/icon-shield.webp" alt="" width="48"><br><b>Revisión de seguridad</b><br>Encuentra contraseñas débiles, repetidas, antiguas o filtradas.</td>
+<td width="50%" valign="top"><img src="images/icon-refresh.webp" alt="" width="48"><br><b>Sincronización cifrada</b><br>Con tu propia cuenta de Google Drive, Dropbox o WebDAV. Puedes conectar varias.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="images/icon-card.webp" alt="" width="48" align="left" hspace="10"><b>Más que accesos</b><br>Tarjetas, notas seguras, identidades, carpetas y campos adicionales.</td>
-<td width="50%" valign="top"><img src="images/icon-upload.webp" alt="" width="48" align="left" hspace="10"><b>Tus datos son tuyos</b><br>Importa desde Chrome, Bitwarden, KeePass o CSV. Exporta cuando quieras.</td>
+<td width="50%" valign="top"><img src="images/icon-card.webp" alt="" width="48"><br><b>Más que accesos</b><br>Tarjetas, notas seguras, identidades, carpetas y campos adicionales.</td>
+<td width="50%" valign="top"><img src="images/icon-upload.webp" alt="" width="48"><br><b>Tus datos son tuyos</b><br>Importa desde Chrome, Bitwarden, KeePass o CSV. Exporta cuando quieras.</td>
 </tr>
 </table>
 

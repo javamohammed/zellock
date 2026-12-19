@@ -27,20 +27,20 @@
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="images/icon-finger.webp" alt="" width="48" align="right" hspace="10"><b>يملأ عنك</b><br>كلمات المرور والبطاقات والعناوين، في المتصفح وفي تطبيقات Android.</td>
-<td width="50%" valign="top"><img src="images/icon-key.webp" alt="" width="48" align="right" hspace="10"><b>مفاتيح المرور</b><br>ادخل دون كلمة مرور، في المتصفح وعلى Android 14 وما بعده.</td>
+<td width="50%" valign="top"><img src="images/icon-finger.webp" alt="" width="48"><br><b>يملأ عنك</b><br>كلمات المرور والبطاقات والعناوين، في المتصفح وفي تطبيقات Android.</td>
+<td width="50%" valign="top"><img src="images/icon-key.webp" alt="" width="48"><br><b>مفاتيح المرور</b><br>ادخل دون كلمة مرور، في المتصفح وعلى Android 14 وما بعده.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="images/icon-clock.webp" alt="" width="48" align="right" hspace="10"><b>رموز التحقق بخطوتين</b><br>رموز TOTP بجانب كلمة المرور، مع مسح رمز QR بالهاتف.</td>
-<td width="50%" valign="top"><img src="images/icon-dice.webp" alt="" width="48" align="right" hspace="10"><b>كلمات مرور قوية</b><br>كلمة جديدة لكل موقع، بالطول الذي تختاره.</td>
+<td width="50%" valign="top"><img src="images/icon-clock.webp" alt="" width="48"><br><b>رموز التحقق بخطوتين</b><br>رموز TOTP بجانب كلمة المرور، مع مسح رمز QR بالهاتف.</td>
+<td width="50%" valign="top"><img src="images/icon-dice.webp" alt="" width="48"><br><b>كلمات مرور قوية</b><br>كلمة جديدة لكل موقع، بالطول الذي تختاره.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="images/icon-shield.webp" alt="" width="48" align="right" hspace="10"><b>فحص الأمان</b><br>يكشف كلمات المرور الضعيفة والمكررة والقديمة والمسربة.</td>
-<td width="50%" valign="top"><img src="images/icon-refresh.webp" alt="" width="48" align="right" hspace="10"><b>مزامنة مشفرة</b><br>عبر حسابك أنت في Google Drive أو Dropbox أو WebDAV، ويمكنك ربط أكثر من واحد.</td>
+<td width="50%" valign="top"><img src="images/icon-shield.webp" alt="" width="48"><br><b>فحص الأمان</b><br>يكشف كلمات المرور الضعيفة والمكررة والقديمة والمسربة.</td>
+<td width="50%" valign="top"><img src="images/icon-refresh.webp" alt="" width="48"><br><b>مزامنة مشفرة</b><br>عبر حسابك أنت في Google Drive أو Dropbox أو WebDAV، ويمكنك ربط أكثر من واحد.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="images/icon-card.webp" alt="" width="48" align="right" hspace="10"><b>أكثر من الحسابات</b><br>بطاقات وملاحظات آمنة وهويات ومجلدات وحقول إضافية.</td>
-<td width="50%" valign="top"><img src="images/icon-upload.webp" alt="" width="48" align="right" hspace="10"><b>بياناتك ملكك</b><br>استورد من Chrome وBitwarden وKeePass وCSV، وصدّر في أي وقت.</td>
+<td width="50%" valign="top"><img src="images/icon-card.webp" alt="" width="48"><br><b>أكثر من الحسابات</b><br>بطاقات وملاحظات آمنة وهويات ومجلدات وحقول إضافية.</td>
+<td width="50%" valign="top"><img src="images/icon-upload.webp" alt="" width="48"><br><b>بياناتك ملكك</b><br>استورد من Chrome وBitwarden وKeePass وCSV، وصدّر في أي وقت.</td>
 </tr>
 </table>
 
