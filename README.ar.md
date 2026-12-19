@@ -27,28 +27,20 @@
 
 <table>
 <tr>
-<td width="64"><img src="images/icon-finger.webp" alt="" width="48"></td>
-<td width="42%"><b>يملأ عنك</b><br>كلمات المرور والبطاقات والعناوين، في المتصفح وفي تطبيقات Android.</td>
-<td width="64"><img src="images/icon-key.webp" alt="" width="48"></td>
-<td width="42%"><b>مفاتيح المرور</b><br>ادخل دون كلمة مرور، في المتصفح وعلى Android 14 وما بعده.</td>
+<td width="50%" valign="top"><img src="images/icon-finger.webp" alt="" width="48" align="right" hspace="10"><b>يملأ عنك</b><br>كلمات المرور والبطاقات والعناوين، في المتصفح وفي تطبيقات Android.</td>
+<td width="50%" valign="top"><img src="images/icon-key.webp" alt="" width="48" align="right" hspace="10"><b>مفاتيح المرور</b><br>ادخل دون كلمة مرور، في المتصفح وعلى Android 14 وما بعده.</td>
 </tr>
 <tr>
-<td width="64"><img src="images/icon-clock.webp" alt="" width="48"></td>
-<td width="42%"><b>رموز التحقق بخطوتين</b><br>رموز TOTP بجانب كلمة المرور، مع مسح رمز QR بالهاتف.</td>
-<td width="64"><img src="images/icon-dice.webp" alt="" width="48"></td>
-<td width="42%"><b>كلمات مرور قوية</b><br>كلمة جديدة لكل موقع، بالطول الذي تختاره.</td>
+<td width="50%" valign="top"><img src="images/icon-clock.webp" alt="" width="48" align="right" hspace="10"><b>رموز التحقق بخطوتين</b><br>رموز TOTP بجانب كلمة المرور، مع مسح رمز QR بالهاتف.</td>
+<td width="50%" valign="top"><img src="images/icon-dice.webp" alt="" width="48" align="right" hspace="10"><b>كلمات مرور قوية</b><br>كلمة جديدة لكل موقع، بالطول الذي تختاره.</td>
 </tr>
 <tr>
-<td width="64"><img src="images/icon-shield.webp" alt="" width="48"></td>
-<td width="42%"><b>فحص الأمان</b><br>يكشف كلمات المرور الضعيفة والمكررة والقديمة والمسربة.</td>
-<td width="64"><img src="images/icon-refresh.webp" alt="" width="48"></td>
-<td width="42%"><b>مزامنة مشفرة</b><br>عبر حسابك أنت في Google Drive أو Dropbox أو WebDAV، ويمكنك ربط أكثر من واحد.</td>
+<td width="50%" valign="top"><img src="images/icon-shield.webp" alt="" width="48" align="right" hspace="10"><b>فحص الأمان</b><br>يكشف كلمات المرور الضعيفة والمكررة والقديمة والمسربة.</td>
+<td width="50%" valign="top"><img src="images/icon-refresh.webp" alt="" width="48" align="right" hspace="10"><b>مزامنة مشفرة</b><br>عبر حسابك أنت في Google Drive أو Dropbox أو WebDAV، ويمكنك ربط أكثر من واحد.</td>
 </tr>
 <tr>
-<td width="64"><img src="images/icon-card.webp" alt="" width="48"></td>
-<td width="42%"><b>أكثر من الحسابات</b><br>بطاقات وملاحظات آمنة وهويات ومجلدات وحقول إضافية.</td>
-<td width="64"><img src="images/icon-upload.webp" alt="" width="48"></td>
-<td width="42%"><b>بياناتك ملكك</b><br>استورد من Chrome وBitwarden وKeePass وCSV، وصدّر في أي وقت.</td>
+<td width="50%" valign="top"><img src="images/icon-card.webp" alt="" width="48" align="right" hspace="10"><b>أكثر من الحسابات</b><br>بطاقات وملاحظات آمنة وهويات ومجلدات وحقول إضافية.</td>
+<td width="50%" valign="top"><img src="images/icon-upload.webp" alt="" width="48" align="right" hspace="10"><b>بياناتك ملكك</b><br>استورد من Chrome وBitwarden وKeePass وCSV، وصدّر في أي وقت.</td>
 </tr>
 </table>
 
@@ -74,8 +66,7 @@
 <tr><td><b>الفتح</b></td><td>البصمة على Android، وWindows Hello على Windows، مع قفل تلقائي</td></tr>
 </table>
 
-> [!IMPORTANT]
-> إن نسيت كلمة المرور الرئيسية فلا يستطيع أحد استرجاعها. أنشئ مفتاح استرداد من الإعدادات واحفظه في مكان آمن.
+> **مهم:** إن نسيت كلمة المرور الرئيسية فلا يستطيع أحد استرجاعها. أنشئ مفتاح استرداد من الإعدادات واحفظه في مكان آمن.
 
 <p align="center"><img src="images/band.webp" alt="" width="100%"></p>
 
@@ -148,7 +139,7 @@ f7419f05803a5cfa30903dcdba6a6ae0ca572a0a1ed0b6e6fdf36338fc4e0168  Zellock_0.1.0_
 
 [سياسة الخصوصية](https://javamohammed.github.io/privacy-zellock.html) · [ادعم Zellock على Ko-fi](https://ko-fi.com/zellock) · للتواصل: [atlasia.labs@gmail.com](mailto:atlasia.labs@gmail.com)
 
-© Atlasia Labs. جميع الحقوق محفوظة.
+‏جميع الحقوق محفوظة © Atlasia Labs
 
 </div>
 

@@ -25,28 +25,20 @@
 
 <table>
 <tr>
-<td width="64"><img src="images/icon-finger.webp" alt="" width="48"></td>
-<td width="42%"><b>Fills for you</b><br>Passwords, cards and addresses, in your browser and in Android apps.</td>
-<td width="64"><img src="images/icon-key.webp" alt="" width="48"></td>
-<td width="42%"><b>Passkeys</b><br>Sign in without a password, in the browser and on Android 14 or later.</td>
+<td width="50%" valign="top"><img src="images/icon-finger.webp" alt="" width="48" align="left" hspace="10"><b>Fills for you</b><br>Passwords, cards and addresses, in your browser and in Android apps.</td>
+<td width="50%" valign="top"><img src="images/icon-key.webp" alt="" width="48" align="left" hspace="10"><b>Passkeys</b><br>Sign in without a password, in the browser and on Android 14 or later.</td>
 </tr>
 <tr>
-<td width="64"><img src="images/icon-clock.webp" alt="" width="48"></td>
-<td width="42%"><b>Two-factor codes</b><br>TOTP codes next to the password, with QR scanning on the phone.</td>
-<td width="64"><img src="images/icon-dice.webp" alt="" width="48"></td>
-<td width="42%"><b>Strong passwords</b><br>A new one for every site, at the length you choose.</td>
+<td width="50%" valign="top"><img src="images/icon-clock.webp" alt="" width="48" align="left" hspace="10"><b>Two-factor codes</b><br>TOTP codes next to the password, with QR scanning on the phone.</td>
+<td width="50%" valign="top"><img src="images/icon-dice.webp" alt="" width="48" align="left" hspace="10"><b>Strong passwords</b><br>A new one for every site, at the length you choose.</td>
 </tr>
 <tr>
-<td width="64"><img src="images/icon-shield.webp" alt="" width="48"></td>
-<td width="42%"><b>Security check</b><br>Finds weak, reused, old and leaked passwords.</td>
-<td width="64"><img src="images/icon-refresh.webp" alt="" width="48"></td>
-<td width="42%"><b>Encrypted sync</b><br>Through your own Google Drive, Dropbox or WebDAV. You can connect several.</td>
+<td width="50%" valign="top"><img src="images/icon-shield.webp" alt="" width="48" align="left" hspace="10"><b>Security check</b><br>Finds weak, reused, old and leaked passwords.</td>
+<td width="50%" valign="top"><img src="images/icon-refresh.webp" alt="" width="48" align="left" hspace="10"><b>Encrypted sync</b><br>Through your own Google Drive, Dropbox or WebDAV. You can connect several.</td>
 </tr>
 <tr>
-<td width="64"><img src="images/icon-card.webp" alt="" width="48"></td>
-<td width="42%"><b>More than logins</b><br>Cards, secure notes, identities, folders and extra fields.</td>
-<td width="64"><img src="images/icon-upload.webp" alt="" width="48"></td>
-<td width="42%"><b>Yours to move</b><br>Import from Chrome, Bitwarden, KeePass or CSV. Export at any time.</td>
+<td width="50%" valign="top"><img src="images/icon-card.webp" alt="" width="48" align="left" hspace="10"><b>More than logins</b><br>Cards, secure notes, identities, folders and extra fields.</td>
+<td width="50%" valign="top"><img src="images/icon-upload.webp" alt="" width="48" align="left" hspace="10"><b>Yours to move</b><br>Import from Chrome, Bitwarden, KeePass or CSV. Export at any time.</td>
 </tr>
 </table>
 

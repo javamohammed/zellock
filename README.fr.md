@@ -25,28 +25,20 @@
 
 <table>
 <tr>
-<td width="64"><img src="images/icon-finger.webp" alt="" width="48"></td>
-<td width="42%"><b>Remplit à votre place</b><br>Mots de passe, cartes et adresses, dans le navigateur et les applications Android.</td>
-<td width="64"><img src="images/icon-key.webp" alt="" width="48"></td>
-<td width="42%"><b>Clés d’accès</b><br>Connectez-vous sans mot de passe, dans le navigateur et sur Android 14 ou plus.</td>
+<td width="50%" valign="top"><img src="images/icon-finger.webp" alt="" width="48" align="left" hspace="10"><b>Remplit à votre place</b><br>Mots de passe, cartes et adresses, dans le navigateur et les applications Android.</td>
+<td width="50%" valign="top"><img src="images/icon-key.webp" alt="" width="48" align="left" hspace="10"><b>Clés d’accès</b><br>Connectez-vous sans mot de passe, dans le navigateur et sur Android 14 ou plus.</td>
 </tr>
 <tr>
-<td width="64"><img src="images/icon-clock.webp" alt="" width="48"></td>
-<td width="42%"><b>Codes à deux facteurs</b><br>Les codes TOTP à côté du mot de passe, avec lecture des QR codes sur le téléphone.</td>
-<td width="64"><img src="images/icon-dice.webp" alt="" width="48"></td>
-<td width="42%"><b>Mots de passe forts</b><br>Un nouveau pour chaque site, à la longueur de votre choix.</td>
+<td width="50%" valign="top"><img src="images/icon-clock.webp" alt="" width="48" align="left" hspace="10"><b>Codes à deux facteurs</b><br>Les codes TOTP à côté du mot de passe, avec lecture des QR codes sur le téléphone.</td>
+<td width="50%" valign="top"><img src="images/icon-dice.webp" alt="" width="48" align="left" hspace="10"><b>Mots de passe forts</b><br>Un nouveau pour chaque site, à la longueur de votre choix.</td>
 </tr>
 <tr>
-<td width="64"><img src="images/icon-shield.webp" alt="" width="48"></td>
-<td width="42%"><b>Contrôle de sécurité</b><br>Trouve les mots de passe faibles, réutilisés, anciens ou divulgués.</td>
-<td width="64"><img src="images/icon-refresh.webp" alt="" width="48"></td>
-<td width="42%"><b>Synchronisation chiffrée</b><br>Par votre propre compte Google Drive, Dropbox ou WebDAV. Vous pouvez en connecter plusieurs.</td>
+<td width="50%" valign="top"><img src="images/icon-shield.webp" alt="" width="48" align="left" hspace="10"><b>Contrôle de sécurité</b><br>Trouve les mots de passe faibles, réutilisés, anciens ou divulgués.</td>
+<td width="50%" valign="top"><img src="images/icon-refresh.webp" alt="" width="48" align="left" hspace="10"><b>Synchronisation chiffrée</b><br>Par votre propre compte Google Drive, Dropbox ou WebDAV. Vous pouvez en connecter plusieurs.</td>
 </tr>
 <tr>
-<td width="64"><img src="images/icon-card.webp" alt="" width="48"></td>
-<td width="42%"><b>Plus que des identifiants</b><br>Cartes, notes sécurisées, identités, dossiers et champs personnalisés.</td>
-<td width="64"><img src="images/icon-upload.webp" alt="" width="48"></td>
-<td width="42%"><b>Vos données vous suivent</b><br>Import depuis Chrome, Bitwarden, KeePass ou CSV. Export à tout moment.</td>
+<td width="50%" valign="top"><img src="images/icon-card.webp" alt="" width="48" align="left" hspace="10"><b>Plus que des identifiants</b><br>Cartes, notes sécurisées, identités, dossiers et champs personnalisés.</td>
+<td width="50%" valign="top"><img src="images/icon-upload.webp" alt="" width="48" align="left" hspace="10"><b>Vos données vous suivent</b><br>Import depuis Chrome, Bitwarden, KeePass ou CSV. Export à tout moment.</td>
 </tr>
 </table>
 
