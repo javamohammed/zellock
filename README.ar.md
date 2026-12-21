@@ -20,6 +20,7 @@
 <a href="https://github.com/javamohammed/zellock/releases/download/v0.1.1/Zellock_0.1.1_x64-setup.exe"><img src="images/get-windows.webp" alt="Windows (.exe)" height="68"></a>
 <a href="https://github.com/javamohammed/zellock/releases/download/v0.1.1/Zellock_0.1.1_amd64.deb"><img src="images/get-deb.webp" alt="Debian / Ubuntu (.deb)" height="68"></a><br>
 <a href="https://github.com/javamohammed/zellock/releases/download/v0.1.1/Zellock_0.1.1_x86_64.flatpak"><img src="images/get-flatpak.webp" alt="Linux (Flatpak)" height="68"></a>
+<a href="https://github.com/javamohammed/zellock/releases/download/v0.1.1/Zellock_0.1.1_amd64.AppImage"><img src="images/get-appimage.webp" alt="Linux (AppImage)" height="68"></a>
 
 </div>
 
@@ -91,6 +92,7 @@
 ```
 sudo apt install ./Zellock_0.1.1_amd64.deb
 flatpak install --user ./Zellock_0.1.1_x86_64.flatpak
+chmod +x Zellock_0.1.1_amd64.AppImage && ./Zellock_0.1.1_amd64.AppImage
 ```
 
 </div>
@@ -106,6 +108,7 @@ flatpak install --user ./Zellock_0.1.1_x86_64.flatpak
 310332432dee095803f7233885fb1b25f344ff41278af62065985cbf36d0bb17  Zellock_0.1.1_x64-setup.exe
 b6d2c8137c71f41ad2e9e316cccc6eea5b8bc0324fc32cf183f3111dc46766b7  Zellock_0.1.1_amd64.deb
 35ff6e89028901a8c953ce17642b2e70bfc8287a69c025ca647358efb9dac438  Zellock_0.1.1_x86_64.flatpak
+75c162359feedd86ef706ad181a176b5f0a4c8cd233bf3b6652537a38f65d522  Zellock_0.1.1_amd64.AppImage
 ```
 
 </div>
