@@ -140,7 +140,7 @@ No. Este repositorio solo contiene las descargas.
 
 <div align="center">
 
-[Política de privacidad](https://javamohammed.github.io/privacy-zellock.html) · [Apoya Zellock en Ko-fi](https://ko-fi.com/zellock) · Contacto: [atlasia.labs@gmail.com](mailto:atlasia.labs@gmail.com)
+[Documento técnico de seguridad (inglés)](docs/WHITEPAPER.md) · [Política de privacidad](https://javamohammed.github.io/privacy-zellock.html) · [Apoya Zellock en Ko-fi](https://ko-fi.com/zellock) · Contacto: [atlasia.labs@gmail.com](mailto:atlasia.labs@gmail.com)
 
 © Atlasia Labs. Todos los derechos reservados.
 

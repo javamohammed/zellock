@@ -142,7 +142,7 @@ b6d2c8137c71f41ad2e9e316cccc6eea5b8bc0324fc32cf183f3111dc46766b7  Zellock_0.1.1_
 
 <div align="center">
 
-[سياسة الخصوصية](https://javamohammed.github.io/privacy-zellock.html) · [ادعم Zellock على Ko-fi](https://ko-fi.com/zellock) · للتواصل: [atlasia.labs@gmail.com](mailto:atlasia.labs@gmail.com)
+[الورقة التقنية للأمان](docs/WHITEPAPER.ar.md) · [سياسة الخصوصية](https://javamohammed.github.io/privacy-zellock.html) · [ادعم Zellock على Ko-fi](https://ko-fi.com/zellock) · للتواصل: [atlasia.labs@gmail.com](mailto:atlasia.labs@gmail.com)
 
 ‏جميع الحقوق محفوظة © Atlasia Labs
 

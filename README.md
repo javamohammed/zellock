@@ -141,7 +141,7 @@ No. This repository only holds the downloads.
 
 <div align="center">
 
-[Privacy policy](https://javamohammed.github.io/privacy-zellock.html) · [Support Zellock on Ko-fi](https://ko-fi.com/zellock) · Contact: [atlasia.labs@gmail.com](mailto:atlasia.labs@gmail.com)
+[Security white paper](docs/WHITEPAPER.md) · [Privacy policy](https://javamohammed.github.io/privacy-zellock.html) · [Support Zellock on Ko-fi](https://ko-fi.com/zellock) · Contact: [atlasia.labs@gmail.com](mailto:atlasia.labs@gmail.com)
 
 © Atlasia Labs. All rights reserved.
 
