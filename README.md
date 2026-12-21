@@ -14,9 +14,10 @@
 ## Download
 
 <a href="https://play.google.com/store/apps/details?id=com.zellock.app"><img src="images/get-android.webp" alt="Android (Google Play)" height="68"></a>
-<a href="https://github.com/javamohammed/zellock/releases/download/v0.1.0/Zellock_0.1.0_x64-setup.exe"><img src="images/get-windows.webp" alt="Windows (.exe)" height="68"></a><br>
-<a href="https://github.com/javamohammed/zellock/releases/download/v0.1.0/Zellock_0.1.0_amd64.deb"><img src="images/get-deb.webp" alt="Debian / Ubuntu (.deb)" height="68"></a>
-<a href="https://github.com/javamohammed/zellock/releases/download/v0.1.0/Zellock_0.1.0_x86_64.flatpak"><img src="images/get-flatpak.webp" alt="Linux (Flatpak)" height="68"></a>
+<a href="https://apps.microsoft.com/detail/9NRK923D6XW0"><img src="images/get-msstore.webp" alt="Windows (Microsoft Store)" height="68"></a><br>
+<a href="https://github.com/javamohammed/zellock/releases/download/v0.1.1/Zellock_0.1.1_x64-setup.exe"><img src="images/get-windows.webp" alt="Windows (.exe)" height="68"></a>
+<a href="https://github.com/javamohammed/zellock/releases/download/v0.1.1/Zellock_0.1.1_amd64.deb"><img src="images/get-deb.webp" alt="Debian / Ubuntu (.deb)" height="68"></a><br>
+<a href="https://github.com/javamohammed/zellock/releases/download/v0.1.1/Zellock_0.1.1_x86_64.flatpak"><img src="images/get-flatpak.webp" alt="Linux (Flatpak)" height="68"></a>
 
 </div>
 
@@ -45,7 +46,7 @@
 
 ## In your browser
 
-The extension works with the Zellock app on the same computer. **[Get it for Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/cnpjccpkpcifmkmbagkipijjcmmajacb)**. It is in review at the Chrome and Firefox stores.
+The extension works with the Zellock app on the same computer. Get it for **[Google Chrome](https://chromewebstore.google.com/detail/feccemabnemklmciomfphkpjcofeolik)** or **[Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/cnpjccpkpcifmkmbagkipijjcmmajacb)**. It is in review at the Firefox store.
 
 <p align="center"><img src="images/browser-en.webp" alt="The browser extension: vault, two-factor code and password generator." width="100%"></p>
 
@@ -77,7 +78,7 @@ The Android app opens with your fingerprint and syncs with your computer. Get it
 3. **Import** your passwords from your browser or your old manager, if you have any.
 4. **Connect the extension**: click its toolbar button, choose Connect, and approve in Zellock.
 
-The Windows installer is not code-signed yet, so Windows may show a SmartScreen warning. Compare the file with the SHA-256 below.
+The Microsoft Store version updates itself. The installer is not code-signed yet, so Windows may show a SmartScreen warning. Compare the file with the SHA-256 below.
 
 The Flatpak version cannot connect to the browser extension. On Debian, Ubuntu or Mint, use the `.deb` file for that.
 
@@ -87,8 +88,8 @@ The Flatpak version cannot connect to the browser extension. On Debian, Ubuntu o
 <div dir="ltr">
 
 ```
-sudo apt install ./Zellock_0.1.0_amd64.deb
-flatpak install --user ./Zellock_0.1.0_x86_64.flatpak
+sudo apt install ./Zellock_0.1.1_amd64.deb
+flatpak install --user ./Zellock_0.1.1_x86_64.flatpak
 ```
 
 </div>
@@ -101,9 +102,9 @@ flatpak install --user ./Zellock_0.1.0_x86_64.flatpak
 <div dir="ltr">
 
 ```
-aabbe34a0d8ae8484b586dafe3b22f85f8f27efb1906906ceba084a872df00cf  Zellock_0.1.0_x64-setup.exe
-01eca8b49878188a3788f3b15b99aa4d08c954a77e8a871bd9fe14c99c4a97f9  Zellock_0.1.0_amd64.deb
-f7419f05803a5cfa30903dcdba6a6ae0ca572a0a1ed0b6e6fdf36338fc4e0168  Zellock_0.1.0_x86_64.flatpak
+310332432dee095803f7233885fb1b25f344ff41278af62065985cbf36d0bb17  Zellock_0.1.1_x64-setup.exe
+b6d2c8137c71f41ad2e9e316cccc6eea5b8bc0324fc32cf183f3111dc46766b7  Zellock_0.1.1_amd64.deb
+35ff6e89028901a8c953ce17642b2e70bfc8287a69c025ca647358efb9dac438  Zellock_0.1.1_x86_64.flatpak
 ```
 
 </div>

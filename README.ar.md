@@ -16,9 +16,10 @@
 ## التحميل
 
 <a href="https://play.google.com/store/apps/details?id=com.zellock.app"><img src="images/get-android.webp" alt="Android (Google Play)" height="68"></a>
-<a href="https://github.com/javamohammed/zellock/releases/download/v0.1.0/Zellock_0.1.0_x64-setup.exe"><img src="images/get-windows.webp" alt="Windows (.exe)" height="68"></a><br>
-<a href="https://github.com/javamohammed/zellock/releases/download/v0.1.0/Zellock_0.1.0_amd64.deb"><img src="images/get-deb.webp" alt="Debian / Ubuntu (.deb)" height="68"></a>
-<a href="https://github.com/javamohammed/zellock/releases/download/v0.1.0/Zellock_0.1.0_x86_64.flatpak"><img src="images/get-flatpak.webp" alt="Linux (Flatpak)" height="68"></a>
+<a href="https://apps.microsoft.com/detail/9NRK923D6XW0"><img src="images/get-msstore.webp" alt="Windows (Microsoft Store)" height="68"></a><br>
+<a href="https://github.com/javamohammed/zellock/releases/download/v0.1.1/Zellock_0.1.1_x64-setup.exe"><img src="images/get-windows.webp" alt="Windows (.exe)" height="68"></a>
+<a href="https://github.com/javamohammed/zellock/releases/download/v0.1.1/Zellock_0.1.1_amd64.deb"><img src="images/get-deb.webp" alt="Debian / Ubuntu (.deb)" height="68"></a><br>
+<a href="https://github.com/javamohammed/zellock/releases/download/v0.1.1/Zellock_0.1.1_x86_64.flatpak"><img src="images/get-flatpak.webp" alt="Linux (Flatpak)" height="68"></a>
 
 </div>
 
@@ -47,7 +48,7 @@
 
 ## في متصفحك
 
-تعمل الإضافة مع تطبيق Zellock على الحاسوب نفسه. **[ثبّتها على Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/cnpjccpkpcifmkmbagkipijjcmmajacb)**، وهي قيد المراجعة في متجري Chrome وFirefox.
+تعمل الإضافة مع تطبيق Zellock على الحاسوب نفسه. ثبّتها على **[Google Chrome](https://chromewebstore.google.com/detail/feccemabnemklmciomfphkpjcofeolik)** أو **[Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/cnpjccpkpcifmkmbagkipijjcmmajacb)**، وهي قيد المراجعة في متجر Firefox.
 
 <p align="center"><img src="images/browser-ar.webp" alt="إضافة المتصفح: الخزينة ورمز التحقق ومولّد كلمات المرور." width="100%"></p>
 
@@ -78,7 +79,7 @@
 3. **استورد** كلمات مرورك من متصفحك أو من مديرك القديم إن وُجدت.
 4. **اربط الإضافة**: اضغط زرها في شريط المتصفح، واختر الربط، ثم وافق في Zellock.
 
-ملف تثبيت Windows غير موقّع بشهادة حتى الآن، لذلك قد يُظهر Windows تحذير SmartScreen. قارن الملف ببصمة SHA-256 أدناه.
+نسخة Microsoft Store تتحدث تلقائياً. أما ملف التثبيت فغير موقّع بشهادة حتى الآن، لذلك قد يُظهر Windows تحذير SmartScreen. قارن الملف ببصمة SHA-256 أدناه.
 
 نسخة Flatpak لا تستطيع الاتصال بإضافة المتصفح. على Debian وUbuntu وMint استعمل ملف `.deb` لذلك.
 
@@ -88,8 +89,8 @@
 <div dir="ltr">
 
 ```
-sudo apt install ./Zellock_0.1.0_amd64.deb
-flatpak install --user ./Zellock_0.1.0_x86_64.flatpak
+sudo apt install ./Zellock_0.1.1_amd64.deb
+flatpak install --user ./Zellock_0.1.1_x86_64.flatpak
 ```
 
 </div>
@@ -102,9 +103,9 @@ flatpak install --user ./Zellock_0.1.0_x86_64.flatpak
 <div dir="ltr">
 
 ```
-aabbe34a0d8ae8484b586dafe3b22f85f8f27efb1906906ceba084a872df00cf  Zellock_0.1.0_x64-setup.exe
-01eca8b49878188a3788f3b15b99aa4d08c954a77e8a871bd9fe14c99c4a97f9  Zellock_0.1.0_amd64.deb
-f7419f05803a5cfa30903dcdba6a6ae0ca572a0a1ed0b6e6fdf36338fc4e0168  Zellock_0.1.0_x86_64.flatpak
+310332432dee095803f7233885fb1b25f344ff41278af62065985cbf36d0bb17  Zellock_0.1.1_x64-setup.exe
+b6d2c8137c71f41ad2e9e316cccc6eea5b8bc0324fc32cf183f3111dc46766b7  Zellock_0.1.1_amd64.deb
+35ff6e89028901a8c953ce17642b2e70bfc8287a69c025ca647358efb9dac438  Zellock_0.1.1_x86_64.flatpak
 ```
 
 </div>
